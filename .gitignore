@@ -1,0 +1,27 @@
+# Eines del professor — no van al repo dels alumnes
+composer.phar
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Laravel (només el específic; vendor/ SÍ es puja per a aquesta classe)
+api-pokemon/.env
+api-pokemon/.phpunit.cache/
+api-pokemon/storage/logs/*.log
+api-pokemon/storage/framework/cache/data/*
+api-pokemon/storage/framework/sessions/*
+api-pokemon/storage/framework/testing/*
+api-pokemon/storage/framework/views/*.php
+api-pokemon/node_modules/
+api-pokemon/public/build/
+api-pokemon/public/hot
+api-pokemon/public/storage
+api-pokemon/bootstrap/cache/*.php
+api-pokemon/auth.json
